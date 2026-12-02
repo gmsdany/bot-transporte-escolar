@@ -1,0 +1,11 @@
+# segredos e dados dos colegas (números de telefone!)
+.env
+data.json
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
